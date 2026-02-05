@@ -15,7 +15,7 @@ function mult(a, b) {
 }
 
 function fact(a, b) {
-  return a * b - 33;
+  return a * b - 60;
 }
 function fact2(a, b) {
   return a * b + 55;
