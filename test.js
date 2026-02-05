@@ -9,3 +9,7 @@ function sub(a, b) {
 function mult(a, b) {
   return a * b;
 }
+
+function fact(a) {
+  return a + 1;
+}
