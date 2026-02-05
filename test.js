@@ -14,6 +14,6 @@ function mult(a, b) {
   }
 }
 
-function fact(a) {
-  return a + 1;
+function fact(a, b) {
+  return a * b + 1;
 }
